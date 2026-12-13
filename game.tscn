@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://gvjyibfmy05w" path="res://bp_1.gd" id="5_7jktm"]
 [ext_resource type="Script" uid="uid://r6r81jks2o1" path="res://bp_2.gd" id="6_ryrav"]
 [ext_resource type="AudioStream" uid="uid://bef5q1nauspvi" path="res://assets/music.ogg" id="7_eow3j"]
+[ext_resource type="Texture2D" uid="uid://6jwkukph4nai" path="res://assets/Macuilxochitl_BGoff.png" id="8_j5wjh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7jktm"]
 size = Vector2(126, 136)
@@ -24,42 +25,26 @@ script = ExtResource("1_e2o6t")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=210175880]
 offset_left = -70.0
-offset_top = -7.0
-offset_right = -30.0
-offset_bottom = 33.0
+offset_top = -549.0
+offset_right = -24.661434
+offset_bottom = -476.10086
 scale = Vector2(30.570002, 16.474594)
 color = Color(0.5121045, 0.99999994, 0.56768185, 1)
 
-[node name="ColorRect2" type="ColorRect" parent="." unique_id=1363672428]
-offset_left = 1151.0
-offset_top = 209.0
-offset_right = 1191.0
-offset_bottom = 249.0
-scale = Vector2(3.345157, 2.2708035)
-color = Color(0.99627095, 0.49597794, 0.36233506, 1)
-
-[node name="ColorRect3" type="ColorRect" parent="." unique_id=212213709]
-offset_left = 1286.0
-offset_top = 17.000015
-offset_right = 1326.0
-offset_bottom = 57.000015
-scale = Vector2(22.065157, 12.510804)
-color = Color(0.5921569, 0.49411765, 0.36078432, 1)
-
 [node name="Player" parent="." unique_id=161736998 instance=ExtResource("1_80nbo")]
 z_index = 10
-position = Vector2(95, 279)
+position = Vector2(559, 161)
 
 [node name="gc1" type="Area2D" parent="." unique_id=1035790032]
 unique_name_in_owner = true
 script = ExtResource("3_fc0e3")
 
 [node name="gcspr" type="Sprite2D" parent="gc1" unique_id=675323812]
-position = Vector2(1724, 267)
+position = Vector2(611, -285)
 texture = ExtResource("3_feb5d")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="gc1" unique_id=500195712]
-position = Vector2(1728, 264)
+position = Vector2(611, -283)
 shape = SubResource("RectangleShape2D_7jktm")
 
 [node name="bp1" type="Area2D" parent="." unique_id=1373455755]
@@ -67,11 +52,11 @@ unique_name_in_owner = true
 script = ExtResource("5_7jktm")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="bp1" unique_id=1678906265]
-position = Vector2(318.5, 265.5)
+position = Vector2(987, -197)
 shape = SubResource("RectangleShape2D_ryrav")
 
 [node name="bpspr" type="Sprite2D" parent="bp1" unique_id=800064505]
-position = Vector2(317, 265)
+position = Vector2(990, -198)
 texture = SubResource("GradientTexture2D_84upj")
 
 [node name="bp2" type="Area2D" parent="." unique_id=1866113052]
@@ -79,13 +64,50 @@ unique_name_in_owner = true
 script = ExtResource("6_ryrav")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="bp2" unique_id=1074226492]
-position = Vector2(586, 261)
+position = Vector2(966, 348)
 shape = SubResource("RectangleShape2D_ryrav")
 
 [node name="bpspr" type="Sprite2D" parent="bp2" unique_id=2067648077]
-position = Vector2(589, 260)
+position = Vector2(967, 345)
 texture = SubResource("GradientTexture2D_84upj")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1561281305]
 stream = ExtResource("7_eow3j")
 autoplay = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1662780056]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1633669906]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 36
+metadata/_edit_use_anchors_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer" unique_id=1384133720]
+position = Vector2(81, 653.99994)
+scale = Vector2(0.308, 0.28711486)
+texture = ExtResource("8_j5wjh")
+
+[node name="bp3" type="Area2D" parent="." unique_id=605379145]
+unique_name_in_owner = true
+script = ExtResource("5_7jktm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bp3" unique_id=1322508815]
+position = Vector2(217, 344)
+shape = SubResource("RectangleShape2D_ryrav")
+
+[node name="bpspr" type="Sprite2D" parent="bp3" unique_id=1179746750]
+position = Vector2(218, 344)
+texture = SubResource("GradientTexture2D_84upj")
+
+[node name="bp4" type="Area2D" parent="." unique_id=1585151494]
+unique_name_in_owner = true
+script = ExtResource("5_7jktm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bp4" unique_id=2139137534]
+position = Vector2(228, -201)
+shape = SubResource("RectangleShape2D_ryrav")
+
+[node name="bpspr" type="Sprite2D" parent="bp4" unique_id=399311845]
+position = Vector2(230, -203)
+texture = SubResource("GradientTexture2D_84upj")

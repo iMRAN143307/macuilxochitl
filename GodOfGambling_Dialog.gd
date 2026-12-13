@@ -9,9 +9,9 @@ const lines: Array[String] = ["Hey there sleepy head!",
  "i am here to tell you one thing my friend",
  "you might have lost the Pirate Token BUT!",
  "what if instead of grinding fortnite chests you grind REAL MONEY?!",
- "Did you know that over 95% of gamblers stop before they make it RAAIIINNN?",
+ "Did you know that over 99% of gamblers stop before they make it RAAIIINNN?",
  "BUT NOT YOU! YOU ARE STRONG! YOU HAVE THAT IRON IN YOU!",
- "GO MAKE ME PROUD! BE PART OF THE 5%",
+ "GO MAKE ME PROUD! BE PART OF THE 1%",
  "LET'S GO GAAMBLINGGGG"]
 
 func _ready() -> void: 
